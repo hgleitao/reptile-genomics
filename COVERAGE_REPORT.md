@@ -1,25 +1,26 @@
 # Reptile Genomics Coverage Report
 
-_Generated: 2026-12-25 21:24 UTC_
+_Generated: 2026-12-25 21:30 UTC_
 
 ## Database Overview
-- **Tracked candidate papers:** 1,188
-- **Papers with extracted accessions:** 14 (31 unique accessions)
+- **Tracked candidate papers:** 2,337
+- **Papers with extracted accessions:** 24 (43 unique accessions)
 
 ### Papers by classification label
 | Label | Count |
 | --- | ---: |
-| `related_sequence_genetics` | 627 |
-| `review_context` | 242 |
-| `core_genomics` | 214 |
-| `review_mixed_taxa` | 105 |
+| `related_sequence_genetics` | 1,121 |
+| `core_genomics` | 543 |
+| `review_context` | 434 |
+| `review_mixed_taxa` | 239 |
 
 ### Extracted accessions by type
 | Type | Count |
 | --- | ---: |
-| `bioproject` | 11 |
+| `bioproject` | 16 |
+| `assembly` | 15 |
 | `sra` | 10 |
-| `assembly` | 9 |
+| `biosample` | 1 |
 | `geo` | 1 |
 
 ## NCBI Reference Genome Coverage by Clade
@@ -33,18 +34,18 @@ _Generated: 2026-12-25 21:24 UTC_
 ## Top Species in Audited Papers
 | Species | Papers |
 | --- | ---: |
-| *Caretta caretta* | 8 |
-| *Pelodiscus sinensis* | 7 |
-| *Chelonia mydas* | 6 |
-| *Alligator sinensis* | 4 |
-| *Alligator mississippiensis* | 3 |
-| *Anolis carolinensis* | 3 |
-| *Aspidoscelis tesselatus* | 2 |
-| *Zootoca vivipara* | 2 |
-| *Thamnophis sirtalis* | 2 |
-| *Chrysemys picta* | 2 |
-| *Crocodylus siamensis* | 2 |
-| *Lepidochelys olivacea* | 2 |
-| *Eretmochelys imbricata* | 2 |
-| *Podarcis liolepis* | 2 |
-| *Anolis sagrei* | 2 |
+| *Pelodiscus sinensis* | 19 |
+| *Chelonia mydas* | 19 |
+| *Caretta caretta* | 18 |
+| *Eretmochelys imbricata* | 10 |
+| *Dermochelys coriacea* | 9 |
+| *Alligator sinensis* | 6 |
+| *Zootoca vivipara* | 5 |
+| *Alligator mississippiensis* | 5 |
+| *Lacerta agilis* | 5 |
+| *Deinagkistrodon acutus* | 4 |
+| *Chrysemys picta* | 4 |
+| *Crocodylus siamensis* | 4 |
+| *Anolis sagrei* | 4 |
+| *Pogona vitticeps* | 4 |
+| *Anolis carolinensis* | 4 |
