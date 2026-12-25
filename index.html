@@ -99,7 +99,7 @@
       <div class="topbar">
         <div>
           <h1>🦎 Reptile Genomics Radar</h1>
-          <p class="sub">Audited, automated discovery hub for non-avian reptile genomics, genetics &amp; omics literature · Updated 2026-12-25 21:05 UTC</p>
+          <p class="sub">Audited, automated discovery hub for non-avian reptile genomics, genetics &amp; omics literature · Updated 2026-12-25 21:09 UTC</p>
           <div class="sources">
             <span class="src-pill">Europe PMC</span>
             <span class="src-pill">Crossref</span>
@@ -118,7 +118,7 @@
         <div class="stat"><div class="num">320</div><div class="lbl">Audited papers</div></div>
         <div class="stat"><div class="num">150</div><div class="lbl">Core genomics</div></div>
         <div class="stat"><div class="num">14</div><div class="lbl">Preprints tracked</div></div>
-        <div class="stat" title="Detected in title/abstract only (full-text Data Availability scanning is planned in Phase 2)"><div class="num">7</div><div class="lbl">Abstract-linked accessions</div></div>
+        <div class="stat"><div class="num">155</div><div class="lbl">Journals &amp; venues</div></div>
       </div>
       <nav class="tabs">
         <button class="tab active" data-tab="papers">Papers</button>
@@ -143,7 +143,6 @@
         <option value="peer">Peer-reviewed</option>
         <option value="preprint">Preprints</option>
       </select>
-      <button class="chip" id="accOnly" title="Currently scans titles and abstracts only; full-text Data Availability scanning is planned">Accession in abstract</button>
     </div>
     <div class="count" id="count"></div>
     <div id="list"></div>
@@ -248,10 +247,8 @@ const ACC_URLS = {"bioproject": "https://www.ncbi.nlm.nih.gov/bioproject/{acc}",
 const qEl = document.getElementById('q');
 const lEl = document.getElementById('label');
 const wEl = document.getElementById('wtype');
-const accBtn = document.getElementById('accOnly');
 const listEl = document.getElementById('list');
 const countEl = document.getElementById('count');
-let onlyAcc = false;
 
 const esc = s => (s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const monthName = ym => {
@@ -269,7 +266,6 @@ function render() {
     const isPre = (it.work_type || '').toLowerCase() === 'preprint';
     if (wtype === 'preprint' && !isPre) return false;
     if (wtype === 'peer' && isPre) return false;
-    if (onlyAcc && !(it.accessions && it.accessions.length)) return false;
     if (!q) return true;
     const hay = [it.title, it.venue, it.doi, it.publication_date, ...(it.accessions||[]).map(a=>a.acc)].join(' ').toLowerCase();
     return hay.includes(q);
@@ -323,11 +319,6 @@ function render() {
 qEl.addEventListener('input', render);
 lEl.addEventListener('change', render);
 wEl.addEventListener('change', render);
-accBtn.addEventListener('click', () => {
-  onlyAcc = !onlyAcc;
-  accBtn.classList.toggle('active', onlyAcc);
-  render();
-});
 render();
 </script>
 </body>
