@@ -1,6 +1,6 @@
 # Reptile Genomics Coverage Report
 
-_Generated: 2026-12-25 21:05 UTC_
+_Generated: 2026-12-25 21:24 UTC_
 
 ## Database Overview
 - **Tracked candidate papers:** 1,188
@@ -30,21 +30,21 @@ _Generated: 2026-12-25 21:05 UTC_
 | Crocodylia | 22 | 7 |
 | Rhynchocephalia | 1 | 0 |
 
-## Top Species in `core_genomics` Papers
+## Top Species in Audited Papers
 | Species | Papers |
 | --- | ---: |
-| *Pelodiscus sinensis* | 8 |
-| *Caretta caretta* | 6 |
+| *Caretta caretta* | 8 |
+| *Pelodiscus sinensis* | 7 |
 | *Chelonia mydas* | 6 |
-| *Crocodylus siamensis* | 5 |
-| *Alligator sinensis* | 5 |
-| *Manouria impressa* | 4 |
-| *Chrysemys picta* | 3 |
-| *Cryptoblepharus bitaeniatus* | 3 |
-| *Cryptoblepharus caudatus* | 3 |
-| *Hemiphyllodactylus yunnanensis* | 3 |
+| *Alligator sinensis* | 4 |
+| *Alligator mississippiensis* | 3 |
 | *Anolis carolinensis* | 3 |
 | *Aspidoscelis tesselatus* | 2 |
 | *Zootoca vivipara* | 2 |
-| *Trachemys scripta* | 2 |
 | *Thamnophis sirtalis* | 2 |
+| *Chrysemys picta* | 2 |
+| *Crocodylus siamensis* | 2 |
+| *Lepidochelys olivacea* | 2 |
+| *Eretmochelys imbricata* | 2 |
+| *Podarcis liolepis* | 2 |
+| *Anolis sagrei* | 2 |
