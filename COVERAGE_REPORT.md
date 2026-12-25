@@ -1,10 +1,10 @@
 # Reptile Genomics Coverage Report
 
-_Generated: 2026-12-25 20:17 UTC_
+_Generated: 2026-12-25 21:05 UTC_
 
 ## Database Overview
 - **Tracked candidate papers:** 1,188
-- **Papers with extracted accessions:** 9 (16 unique accessions)
+- **Papers with extracted accessions:** 14 (31 unique accessions)
 
 ### Papers by classification label
 | Label | Count |
@@ -17,9 +17,9 @@ _Generated: 2026-12-25 20:17 UTC_
 ### Extracted accessions by type
 | Type | Count |
 | --- | ---: |
-| `bioproject` | 6 |
-| `sra` | 6 |
-| `assembly` | 3 |
+| `bioproject` | 11 |
+| `sra` | 10 |
+| `assembly` | 9 |
 | `geo` | 1 |
 
 ## NCBI Reference Genome Coverage by Clade
