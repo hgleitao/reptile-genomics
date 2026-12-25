@@ -32,13 +32,26 @@
   a.title { color:var(--fg); text-decoration:none; font-weight:600; }
   a.title:hover { color:var(--accent); text-decoration:underline; }
   .count { color:var(--muted); font-size:.85rem; margin-bottom:.6rem; }
-  pre.md { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1rem 1.2rem; overflow-x:auto; white-space:pre-wrap; font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace; }
+  .md-card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1.1rem 1.35rem; }
+  .md-card h2 { margin:0 0 .5rem; font-size:1.3rem; }
+  .md-card h3 { margin:1.35rem 0 .5rem; font-size:1.08rem; color:var(--accent); }
+  .md-card h4 { margin:1.1rem 0 .4rem; font-size:.98rem; }
+  .md-card p { margin:.4rem 0; color:var(--fg); }
+  .md-card a { color:var(--accent); text-decoration:none; }
+  .md-card a:hover { text-decoration:underline; }
+  .md-card code { background:#0d1117; border:1px solid var(--border); border-radius:4px; padding:.05rem .3rem; font-size:.85em; }
+  .table-wrap { overflow-x:auto; margin:.5rem 0 1rem; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; }
+  th, td { text-align:left; padding:.5rem .7rem; border-bottom:1px solid var(--border); }
+  th { color:var(--muted); font-weight:600; }
+  ul.md-list { margin:.4rem 0 .8rem; padding-left:1.25rem; display:grid; gap:.4rem; }
+  .muted { color:var(--muted); }
 </style>
 </head>
 <body>
 <header>
   <h1>🦎 Reptile Genomics Radar</h1>
-  <p class="sub">Audited non-avian reptile genomics, genetics &amp; omics literature · Updated 2026-12-25 20:45 UTC</p>
+  <p class="sub">Audited non-avian reptile genomics, genetics &amp; omics literature · Updated 2026-12-25 20:49 UTC</p>
   <div class="stats">
     <div class="stat"><b>320</b> audited papers</div>
     <div class="stat"><b>150</b> core genomics</div>
@@ -64,72 +77,68 @@
   <div id="list"></div>
 </section>
 <section class="panel" id="panel-coverage">
-  <pre class="md"># Reptile Genomics Coverage Report
-
-_Generated: 2026-12-25 20:17 UTC_
-
-## Database Overview
-- **Tracked candidate papers:** 1,188
-- **Papers with extracted accessions:** 9 (16 unique accessions)
-
-### Papers by classification label
-| Label | Count |
-| --- | ---: |
-| `related_sequence_genetics` | 627 |
-| `review_context` | 242 |
-| `core_genomics` | 214 |
-| `review_mixed_taxa` | 105 |
-
-### Extracted accessions by type
-| Type | Count |
-| --- | ---: |
-| `bioproject` | 6 |
-| `sra` | 6 |
-| `assembly` | 3 |
-| `geo` | 1 |
-
-## NCBI Reference Genome Coverage by Clade
-| Clade | Total Assemblies | Chromosome-Level |
-| --- | ---: | ---: |
-| Squamata | 593 | 209 |
-| Testudines | 129 | 64 |
-| Crocodylia | 22 | 7 |
-| Rhynchocephalia | 1 | 0 |
-
-## Top Species in `core_genomics` Papers
-| Species | Papers |
-| --- | ---: |
-| *Pelodiscus sinensis* | 8 |
-| *Caretta caretta* | 6 |
-| *Chelonia mydas* | 6 |
-| *Crocodylus siamensis* | 5 |
-| *Alligator sinensis* | 5 |
-| *Manouria impressa* | 4 |
-| *Chrysemys picta* | 3 |
-| *Cryptoblepharus bitaeniatus* | 3 |
-| *Cryptoblepharus caudatus* | 3 |
-| *Hemiphyllodactylus yunnanensis* | 3 |
-| *Anolis carolinensis* | 3 |
-| *Aspidoscelis tesselatus* | 2 |
-| *Zootoca vivipara* | 2 |
-| *Trachemys scripta* | 2 |
-| *Thamnophis sirtalis* | 2 |</pre>
+  <div class="md-card"><h2>Reptile Genomics Coverage Report</h2>
+<p>_Generated: 2026-12-25 20:17 UTC_</p>
+<h3>Database Overview</h3>
+<ul class="md-list">
+<li><strong>Tracked candidate papers:</strong> 1,188</li>
+<li><strong>Papers with extracted accessions:</strong> 9 (16 unique accessions)</li>
+</ul>
+<h4>Papers by classification label</h4>
+<div class="table-wrap"><table><thead><tr><th>Label</th><th>Count</th></tr></thead><tbody>
+<tr><td><code>related_sequence_genetics</code></td><td>627</td></tr>
+<tr><td><code>review_context</code></td><td>242</td></tr>
+<tr><td><code>core_genomics</code></td><td>214</td></tr>
+<tr><td><code>review_mixed_taxa</code></td><td>105</td></tr>
+</tbody></table></div>
+<h4>Extracted accessions by type</h4>
+<div class="table-wrap"><table><thead><tr><th>Type</th><th>Count</th></tr></thead><tbody>
+<tr><td><code>bioproject</code></td><td>6</td></tr>
+<tr><td><code>sra</code></td><td>6</td></tr>
+<tr><td><code>assembly</code></td><td>3</td></tr>
+<tr><td><code>geo</code></td><td>1</td></tr>
+</tbody></table></div>
+<h3>NCBI Reference Genome Coverage by Clade</h3>
+<div class="table-wrap"><table><thead><tr><th>Clade</th><th>Total Assemblies</th><th>Chromosome-Level</th></tr></thead><tbody>
+<tr><td>Squamata</td><td>593</td><td>209</td></tr>
+<tr><td>Testudines</td><td>129</td><td>64</td></tr>
+<tr><td>Crocodylia</td><td>22</td><td>7</td></tr>
+<tr><td>Rhynchocephalia</td><td>1</td><td>0</td></tr>
+</tbody></table></div>
+<h3>Top Species in <code>core_genomics</code> Papers</h3>
+<div class="table-wrap"><table><thead><tr><th>Species</th><th>Papers</th></tr></thead><tbody>
+<tr><td><em>Pelodiscus sinensis</em></td><td>8</td></tr>
+<tr><td><em>Caretta caretta</em></td><td>6</td></tr>
+<tr><td><em>Chelonia mydas</em></td><td>6</td></tr>
+<tr><td><em>Crocodylus siamensis</em></td><td>5</td></tr>
+<tr><td><em>Alligator sinensis</em></td><td>5</td></tr>
+<tr><td><em>Manouria impressa</em></td><td>4</td></tr>
+<tr><td><em>Chrysemys picta</em></td><td>3</td></tr>
+<tr><td><em>Cryptoblepharus bitaeniatus</em></td><td>3</td></tr>
+<tr><td><em>Cryptoblepharus caudatus</em></td><td>3</td></tr>
+<tr><td><em>Hemiphyllodactylus yunnanensis</em></td><td>3</td></tr>
+<tr><td><em>Anolis carolinensis</em></td><td>3</td></tr>
+<tr><td><em>Aspidoscelis tesselatus</em></td><td>2</td></tr>
+<tr><td><em>Zootoca vivipara</em></td><td>2</td></tr>
+<tr><td><em>Trachemys scripta</em></td><td>2</td></tr>
+<tr><td><em>Thamnophis sirtalis</em></td><td>2</td></tr>
+</tbody></table></div></div>
 </section>
 <section class="panel" id="panel-digest">
-  <pre class="md"># Reptile Genomics Weekly Digest (2026-12-18 to 2026-12-25)
-
-_Generated: 2026-12-25 20:17 UTC_
-
-- **In-scope papers this week:** 30 (3 `core_genomics`, 27 `related_sequence_genetics`)
-- **Total preprint → peer-reviewed links detected:** 0
-
-## Core Genomics Highlights
-- **2026-12-23** (*Developmental and comparative immunology*): [Evolutionary organization of the caspase repertoire and immune-responsive specialization of the caspase-1-like gene in Pelodiscus sinensis.](https://doi.org/10.1016/j.dci.2026.105786)
-- **2026-12-22** (*Herpetological Monographs*): [Development and Evaluation of a Repatriation Protocol for Confiscated Alligator Snapping Turtles (Macrochelys temminckii)](https://doi.org/10.1655/0733-1347-40.1.62)
-- **2026-12-18** (*Systematic Biology*): [Linking Phylogenetic Networks and Historical Biogeography to Investigate the Geographic Context of Introgression in Plestiodon Skinks](https://doi.org/10.1093/sysbio/syag100)
-
-## Preprint → Peer-Reviewed Links
-_No preprint-to-published transitions detected yet._</pre>
+  <div class="md-card"><h2>Reptile Genomics Weekly Digest (2026-12-18 to 2026-12-25)</h2>
+<p>_Generated: 2026-12-25 20:17 UTC_</p>
+<ul class="md-list">
+<li><strong>In-scope papers this week:</strong> 30 (3 <code>core_genomics</code>, 27 <code>related_sequence_genetics</code>)</li>
+<li><strong>Total preprint → peer-reviewed links detected:</strong> 0</li>
+</ul>
+<h3>Core Genomics Highlights</h3>
+<ul class="md-list">
+<li><strong>2026-12-23</strong> (<em>Developmental and comparative immunology</em>): <a href="https://doi.org/10.1016/j.dci.2026.105786" target="_blank" rel="noopener">Evolutionary organization of the caspase repertoire and immune-responsive specialization of the caspase-1-like gene in Pelodiscus sinensis.</a></li>
+<li><strong>2026-12-22</strong> (<em>Herpetological Monographs</em>): <a href="https://doi.org/10.1655/0733-1347-40.1.62" target="_blank" rel="noopener">Development and Evaluation of a Repatriation Protocol for Confiscated Alligator Snapping Turtles (Macrochelys temminckii)</a></li>
+<li><strong>2026-12-18</strong> (<em>Systematic Biology</em>): <a href="https://doi.org/10.1093/sysbio/syag100" target="_blank" rel="noopener">Linking Phylogenetic Networks and Historical Biogeography to Investigate the Geographic Context of Introgression in Plestiodon Skinks</a></li>
+</ul>
+<h3>Preprint → Peer-Reviewed Links</h3>
+<p>_No preprint-to-published transitions detected yet._</p></div>
 </section>
 <script>
 document.querySelectorAll('.tab').forEach(btn => {
