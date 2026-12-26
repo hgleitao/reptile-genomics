@@ -102,7 +102,7 @@
       <div class="topbar">
         <div>
           <h1>🦎 Reptile Genomics</h1>
-          <p class="sub">Curated non-avian reptile genomics and genetics literature · Updated 2026-12-26 08:05 UTC</p>
+          <p class="sub">Curated non-avian reptile genomics and genetics literature · Updated 2026-12-26 08:10 UTC</p>
           <div class="sources">
             <span class="src-pill">Europe PMC</span>
             <span class="src-pill">Crossref</span>
@@ -113,7 +113,7 @@
           </div>
         </div>
         <div class="actions">
-          <button class="btn" id="themeBtn" title="Toggle light/dark theme">☀️ Light</button>
+          <button class="btn" id="themeBtn" title="Theme mode: auto (click to cycle Auto / Light / Dark)">Auto</button>
           <a class="btn" href="https://github.com/hgleitao/reptile-genomics" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </div>
@@ -242,14 +242,24 @@
 <script>
 const root = document.documentElement;
 const themeBtn = document.getElementById('themeBtn');
-const savedTheme = localStorage.getItem('rgr-theme') || 'dark';
-function applyTheme(t) {
-  root.setAttribute('data-theme', t);
-  themeBtn.textContent = t === 'light' ? '🌙 Dark' : '☀️ Light';
-  localStorage.setItem('rgr-theme', t);
+function autoThemeByTime() {
+  const hr = new Date().getHours();
+  return (hr >= 7 && hr < 19) ? 'light' : 'dark';
 }
-applyTheme(savedTheme);
-themeBtn.addEventListener('click', () => applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light'));
+let themeMode = localStorage.getItem('rgr-theme-mode') || 'auto';
+function applyThemeMode(mode) {
+  themeMode = mode;
+  localStorage.setItem('rgr-theme-mode', mode);
+  const resolved = mode === 'auto' ? autoThemeByTime() : mode;
+  root.setAttribute('data-theme', resolved);
+  themeBtn.textContent = mode === 'auto' ? (resolved === 'light' ? 'Auto (Light)' : 'Auto (Dark)') : (mode === 'light' ? 'Light' : 'Dark');
+  themeBtn.title = 'Theme mode: ' + mode + ' (click to cycle Auto / Light / Dark)';
+}
+applyThemeMode(themeMode);
+themeBtn.addEventListener('click', () => {
+  const next = themeMode === 'auto' ? 'light' : (themeMode === 'light' ? 'dark' : 'auto');
+  applyThemeMode(next);
+});
 
 document.querySelectorAll('.tab').forEach(btn => {
   btn.addEventListener('click', () => {
