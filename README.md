@@ -1,7 +1,8 @@
-# Reptile Genomics Radar — Live Hub
+# Reptile Genomics
 
-Searchable static web hub for non-avian reptile genomics, genetics & omics literature.
+Curated non-avian reptile genomics and genetics literature.
 
-- Live site: https://hgleitao.github.io/reptile-genomics-radar-hub/
-- [Clade Coverage Report](COVERAGE_REPORT.md)
+- Live site: https://hgleitao.github.io/reptile-genomics/
+- RSS feed: https://hgleitao.github.io/reptile-genomics/feed.xml
+- [Coverage Report](COVERAGE_REPORT.md)
 - [Weekly Digest](WEEKLY_DIGEST.md)
