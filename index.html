@@ -94,15 +94,59 @@
   footer { border-top:1px solid var(--border); color:var(--muted); font-size:.82rem; padding:1.5rem 0 2.5rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:.75rem; }
   footer a { color:var(--accent); text-decoration:none; }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+<style id="editorial-polish">
+  body { font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-feature-settings:"cv02","cv03","cv04","cv11"; }
+  h1 { font-family:"Newsreader",Georgia,serif; font-weight:500; font-size:2.35rem; letter-spacing:-.025em; line-height:1.08; }
+  h2, .md-card h2 { font-family:"Newsreader",Georgia,serif; font-weight:500; font-size:1.55rem; letter-spacing:-.015em; }
+  .series-nav { display:flex; gap:1.1rem; font-size:.78rem; letter-spacing:.06em; text-transform:uppercase; font-weight:600; margin-bottom:1.1rem; padding-bottom:.75rem; border-bottom:1px solid var(--border); flex-wrap:wrap; }
+  .series-nav a { color:var(--muted); text-decoration:none; transition:color .15s; }
+  .series-nav a:hover { color:var(--fg); }
+  .series-nav a.current { color:var(--accent); }
+  .hero { background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--fg) 6%, transparent) 1px, transparent 0), radial-gradient(ellipse at top left, var(--accent-soft), transparent 60%); background-size: 22px 22px, 100% 100%; }
+  header { padding:1.4rem 0 0; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); margin:1.35rem 0 .25rem; }
+  .stat { background:none; border:none; border-radius:0; box-shadow:none; padding:1rem .75rem 1rem 0; }
+  .stat + .stat { border-left:1px solid var(--border); padding-left:1.15rem; }
+  .stat .num { font-family:"Newsreader",Georgia,serif; font-size:2rem; font-weight:500; font-variant-numeric:tabular-nums; letter-spacing:-.02em; }
+  .stat .lbl { font-size:.72rem; text-transform:uppercase; letter-spacing:.07em; font-weight:600; margin-top:.15rem; }
+  .tabs { gap:1.25rem; margin-top:0; }
+  .tab { padding:.75rem .1rem; font-size:.88rem; letter-spacing:.01em; }
+  .month-hdr { font-family:"Newsreader",Georgia,serif; font-size:1.15rem; text-transform:none; letter-spacing:-.01em; font-weight:500; color:var(--fg); margin:1.85rem 0 .7rem; padding-bottom:.35rem; border-bottom:1px solid var(--border); }
+  .list { gap:.55rem; }
+  .card { border-radius:10px; padding:1.05rem 1.25rem; box-shadow:none; border-color:var(--border); }
+  .card:hover { transform:none; border-color:var(--accent); background:var(--surface-2); }
+  .card:has(.core) { border-left:3px solid var(--accent); }
+  .meta { font-size:.76rem; letter-spacing:.02em; margin-bottom:.42rem; gap:.45rem; }
+  .badge { border:none; background:var(--surface-2); color:var(--muted); padding:.14rem .5rem; font-size:.69rem; font-weight:600; letter-spacing:.03em; text-transform:uppercase; border-radius:4px; }
+  .badge.core { background:var(--accent-soft); color:var(--accent); }
+  .badge.rel { background:var(--surface-2); color:var(--blue); }
+  .badge.pre { background:transparent; border:1px solid var(--amber); color:var(--amber); }
+  a.title { font-family:"Newsreader",Georgia,serif; font-size:1.16rem; font-weight:500; line-height:1.35; letter-spacing:-.01em; }
+  .copy-btn { border-radius:5px; font-size:.7rem; letter-spacing:.03em; text-transform:uppercase; font-weight:600; background:transparent; }
+  .bar-track { height:8px; border-radius:999px; }
+  .chart-card, .md-card { border-radius:10px; padding:1.35rem 1.5rem; box-shadow:none; }
+  .chart-card h3 { font-family:"Newsreader",Georgia,serif; font-size:1.15rem; font-weight:500; margin-bottom:.9rem; }
+  @media (max-width:640px) {
+    h1 { font-size:1.85rem; }
+    .stats { grid-template-columns:repeat(2,1fr); }
+    .stat + .stat { border-left:none; padding-left:0; }
+  }
+</style>
+
 </head>
 <body>
 <div class="hero">
   <div class="wrap">
     <header>
+      <nav class="series-nav"><a class="current" href="./">Reptiles</a><a href="amphibians/">Amphibians</a><a href="sex-chromosomes/">Sex Chromosomes</a></nav>
       <div class="topbar">
         <div>
           <h1>🦎 Reptile Genomics</h1>
-          <p class="sub">Curated non-avian reptile genomics and genetics literature · Updated 2026-12-26 08:37 UTC</p>
+          <p class="sub">Curated non-avian reptile genomics and genetics literature · Updated 2026-12-26 08:40 UTC</p>
 
         </div>
         <div class="actions">
