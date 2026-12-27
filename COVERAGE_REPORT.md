@@ -1,16 +1,16 @@
 # Reptile Genomics Coverage Report
 
-_Generated: 2026-12-25 21:30 UTC_
+_Generated: 2026-12-27 08:00 UTC_
 
 ## Database Overview
-- **Tracked candidate papers:** 2,337
+- **Tracked candidate papers:** 2,342
 - **Papers with extracted accessions:** 24 (43 unique accessions)
 
 ### Papers by classification label
 | Label | Count |
 | --- | ---: |
-| `related_sequence_genetics` | 1,121 |
-| `core_genomics` | 543 |
+| `related_sequence_genetics` | 1,124 |
+| `core_genomics` | 545 |
 | `review_context` | 434 |
 | `review_mixed_taxa` | 239 |
 
@@ -43,9 +43,9 @@ _Generated: 2026-12-25 21:30 UTC_
 | *Zootoca vivipara* | 5 |
 | *Alligator mississippiensis* | 5 |
 | *Lacerta agilis* | 5 |
+| *Trachemys scripta* | 4 |
 | *Deinagkistrodon acutus* | 4 |
 | *Chrysemys picta* | 4 |
 | *Crocodylus siamensis* | 4 |
 | *Anolis sagrei* | 4 |
 | *Pogona vitticeps* | 4 |
-| *Anolis carolinensis* | 4 |
